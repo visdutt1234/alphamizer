@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import Image from 'next/image'
+import StaticImage from './StaticImage'
 import { useClientMount } from '../hooks/useClientMount'
 
 interface NavigationProps {
@@ -22,7 +22,7 @@ export default function Navigation({ onRequestDemo, onContactUs }: NavigationPro
           <div id="w-node-_5a9b7bd7-b0e9-48f8-40dc-e33e5ea91e32-5ea91e2f" className="w-layout-grid navbar--content--grid">
             <div id="w-node-_5a9b7bd7-b0e9-48f8-40dc-e33e5ea91e33-5ea91e2f" className="w-layout-vflex navbar--content--grid--item leading">
               <a href="/" aria-current="page" className="w-inline-block w--current">
-                <Image
+                <StaticImage
                   src="/image/logo.jpeg"
                   width={200}
                   height={50}
@@ -104,7 +104,7 @@ export default function Navigation({ onRequestDemo, onContactUs }: NavigationPro
             <div id="w-node-_5a9b7bd7-b0e9-48f8-40dc-e33e5ea91e4c-5ea91e2f" className="w-layout-grid navbar--content--grid">
               <div id="w-node-_5a9b7bd7-b0e9-48f8-40dc-e33e5ea91e4d-5ea91e2f" className="w-layout-vflex navbar--content--grid--item leading">
                 <a href="/" aria-current="page" className="w-inline-block w--current">
-                  <Image
+                  <StaticImage
                     src="/image/logo.jpeg"
                     width={200}
                     height={50}

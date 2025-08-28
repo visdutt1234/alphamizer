@@ -4,12 +4,10 @@ const nextConfig = {
   //   reactCompiler: true,
   // },
   images: {
+    unoptimized: true, // Completely disable image optimization
     domains: ['cdn.prod.website-files.com', 'alphamizer.vercel.app'],
     dangerouslyAllowSVG: true,
     contentSecurityPolicy: "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:;",
-    unoptimized: true, // Disable image optimization to serve static files directly
-    loader: 'default',
-    path: '',
   },
 
   async headers() {

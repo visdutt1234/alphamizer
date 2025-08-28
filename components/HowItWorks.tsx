@@ -1,6 +1,6 @@
 'use client'
 
-import Image from 'next/image'
+import StaticImage from './StaticImage'
 
 export default function HowItWorks() {
   return (
@@ -114,7 +114,7 @@ export default function HowItWorks() {
                 </div>
               </div>
               <div className="div-block-26">
-                <Image
+                <StaticImage
                   src="/image/6621481990587be3035dfc72_group_201321315274.png"
                   width={600}
                   height={400}
@@ -132,7 +132,7 @@ export default function HowItWorks() {
           <div id="w-node-_2c561940-bf5c-9d49-0421-d2e8587a3502-de17f5b2" className="div-block-28">
             <div className="w-layout-hflex flex-block-2">
               <div className="div-block-26">
-                <Image
+                <StaticImage
                   src="/image/66214833cf922abb791e7b49_group_201321315286.png"
                   width={600}
                   height={400}
@@ -327,7 +327,7 @@ export default function HowItWorks() {
                 </div>
               </div>
               <div className="div-block-26">
-                <Image
+                <StaticImage
                   src="/image/66214848ac3ac9579db99469_group_201321315287.png"
                   width={600}
                   height={400}

@@ -1,6 +1,6 @@
 'use client'
 
-import Image from 'next/image'
+import StaticImage from './StaticImage'
 
 export default function Partners() {
   const partnerLogos = [
@@ -27,7 +27,7 @@ export default function Partners() {
           <div className="div-block-32">
             <div className="partners-content--container">
               {partnerLogos.map((logo, index) => (
-                <Image
+                <StaticImage
                   key={index}
                   src={logo.src}
                   width={150}
@@ -42,7 +42,7 @@ export default function Partners() {
           <div className="marquee">
             <div className="marquee-content scroll">
               {partnerLogos.map((logo, index) => (
-                <Image
+                <StaticImage
                   key={`scroll-1-${index}`}
                   src={logo.src}
                   width={150}
@@ -54,7 +54,7 @@ export default function Partners() {
             </div>
             <div className="marquee-content scroll">
               {partnerLogos.map((logo, index) => (
-                <Image
+                <StaticImage
                   key={`scroll-2-${index}`}
                   src={logo.src}
                   width={150}

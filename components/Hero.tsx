@@ -1,6 +1,6 @@
 'use client'
 
-import Image from 'next/image'
+import StaticImage from './StaticImage'
 
 interface HeroProps {
   onRequestDemo: () => void
@@ -83,7 +83,7 @@ export default function Hero({ onRequestDemo }: HeroProps) {
           </div>
           
           <div id="w-node-ecce9ac8-362b-fd29-c979-d0c19b0153c6-9b0153b9" className="hero-content-image">
-            <Image
+            <StaticImage
               src="/image/662147fb1edd36a700fb6fea_group_201321315270.png"
               width={600}
               height={400}

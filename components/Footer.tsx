@@ -1,6 +1,6 @@
 'use client'
 
-import Image from 'next/image'
+import StaticImage from './StaticImage'
 import Link from 'next/link'
 
 interface FooterProps {
@@ -16,7 +16,7 @@ export default function Footer({ onRequestDemo, onContactUs }: FooterProps) {
           <div className="div-block-6">
             <div className="w-layout-hflex flex-block-7 wrap">
               <a href="#" className="footer-brand w-inline-block">
-                <Image
+                <img
                   src="/image/logo.jpeg"
                   width={150}
                   height={40}
@@ -31,7 +31,7 @@ export default function Footer({ onRequestDemo, onContactUs }: FooterProps) {
                   rel="noopener noreferrer"
                   className="footer-social-link social-1 w-inline-block"
                 >
-                  <Image
+                  <StaticImage
                     src="/image/6438cefd3d4e697c8fcdf4f1_icons_linkedin.svg"
                     width={30}
                     height={30}
@@ -45,7 +45,7 @@ export default function Footer({ onRequestDemo, onContactUs }: FooterProps) {
                   rel="noopener noreferrer"
                   className="footer-social-link w-inline-block"
                 >
-                  <Image
+                  <StaticImage
                     src="/image/6438cf0cabc1f585e20b9f94_icons_twitter.svg"
                     width={29}
                     height={29}

@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useState } from 'react'
-import Image from 'next/image'
+import StaticImage from './StaticImage'
 
 interface ContactUsModalProps {
   isOpen: boolean
@@ -23,7 +23,7 @@ export default function ContactUsModal({ isOpen, onClose }: ContactUsModalProps)
         <div className="uui-container-small">
           <div className="uui-padding-vertical-xhuge-3">
             <div id="contact-us-close-modal" className="div-block-8 close-modal modal-contact-trigger-close" onClick={onClose}>
-              <Image
+              <StaticImage
                 src="/image/6438e99f114dbd7f23beba1b_close.svg"
                 width={30}
                 height={30}
