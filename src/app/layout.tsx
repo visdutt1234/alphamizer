@@ -35,7 +35,7 @@ export default function RootLayout({
         <link rel="shortcut icon" href="https://cdn.prod.website-files.com/641238e22ba5cd41cda1035b/664508c32597217bba1675ff_Favicon%2032px%20tbg.png" type="image/x-icon" />
         <link rel="apple-touch-icon" href="https://cdn.prod.website-files.com/641238e22ba5cd41cda1035b/6633087ab561a68b1bfc8560_Frame%201321315032fasd.png" />
         <link rel="canonical" href="https://www.alphamizer.io" />
-        <script async src="/js/js_id_g_x5bbemk7jt"></script>
+        <script async src="/js/js_id_g_x5bbemk7jt.js"></script>
       </head>
       <body className="body-2" data-ix="close-modal" style={{ transition: 'all' }}>
         {children}
