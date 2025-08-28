@@ -8,7 +8,10 @@ const nextConfig = {
     dangerouslyAllowSVG: true,
     contentSecurityPolicy: "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:;",
     unoptimized: true, // Disable image optimization to serve static files directly
+    loader: 'default',
+    path: '',
   },
+
   async headers() {
     return [
       {
